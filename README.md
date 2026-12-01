@@ -5,6 +5,7 @@
 | Area | Skills |
 |---|---|
 | **CI/CD** | Jenkins, GitLab CI/CD, GitHub Actions, Azure DevOps, unit/SIL/PIL/HIL test stages, JFrog Artifactory |
+| **Scripting** | Python, Bash/Shell, Perl, PowerShell, Batch, YAML, Groovy, CAPL |
 | **DevOps & Platform** | Docker, Kubernetes, Helm, Terraform, Bicep, Ansible, ArgoCD, AWS, Azure |
 | **Software Integration** | End-to-end integration on multicore ECUs, integration planning, delivery coordination, AUTOSAR BSW integration, ECU bring-up, integration testing (ASPICE SWE.5), first error analysis |
 | **Embedded** | C/C++, Infineon AURIX, ST SPC58, TI Jacinto (ARM), AUTOSAR (EB tresos, DaVinci), CAN/CAN FD, XCP, Lauterbach TRACE32, CANoe |
@@ -12,7 +13,6 @@
 | **Build Systems** | CMake, Bazel, Make, ccache, cross-compilation (GHS, TASKING, GCC) |
 | **DevSecOps** | SBOM (SPDX, CycloneDX), cosign signing, Trivy/Grype, SAST, gitleaks, OIDC |
 | **Quality & Safety** | ISO 26262, Automotive SPICE, ISO/SAE 21434, Polyspace, MISRA, IBM DOORS |
-| **Scripting** | Python, Bash/Shell, Perl, PowerShell, Batch, YAML, Groovy, CAPL |
 
 ## Focus Areas
 
