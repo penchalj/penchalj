@@ -17,5 +17,5 @@
 ## :dart: Focus Areas
 
 - :jigsaw: Software Integration
-- :package: CI/CD, Build & Release Engineering
+- :package: CI/CD, Platform, Build & Release Engineering
 - :rocket: DevOps & DevSecOps
