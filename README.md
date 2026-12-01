@@ -17,14 +17,5 @@
 ## :dart: Focus Areas
 
 - :jigsaw: Software Integration
-- :package: Build & Release Engineering
+- :package: CI/CD, Build & Release Engineering
 - :rocket: DevOps & DevSecOps
-
-## :pushpin: Pinned Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| :penguin: [secure-linux-platform](https://github.com/penchalj/secure-linux-platform) | Hardened Yocto 6.0 LTS embedded Linux platform with a GitLab DevSecOps pipeline, shared and signed build cache, SBOM and runtime tests | Yocto, kas, GitLab CI, SBOM |
-| :hammer_and_wrench: [swarmforge-bazel-build](https://github.com/penchalj/swarmforge-bazel-build) | Reproducible Bazel build and release platform with caching, affected-test selection, SBOM, CVE gate and keyless signing | Bazel, GitHub Actions, Docker, cosign |
-| :cloud: [multi-stack-devops-infra-automation](https://github.com/penchalj/multi-stack-devops-infra-automation) | Multi-tier AWS infrastructure provisioned with Terraform and configured with Ansible | Terraform, Ansible, Docker, AWS |
-| :whale: [kubernetes-voting-app-cicd](https://github.com/penchalj/kubernetes-voting-app-cicd) | GitOps deployment of polyglot microservices on Amazon EKS | GitHub Actions, ArgoCD, Kustomize, EKS |
