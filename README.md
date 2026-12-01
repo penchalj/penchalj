@@ -28,14 +28,3 @@
 | :hammer_and_wrench: [swarmforge-bazel-build](https://github.com/penchalj/swarmforge-bazel-build) | Reproducible Bazel build and release platform with caching, affected-test selection, SBOM, CVE gate and keyless signing | Bazel, GitHub Actions, Docker, cosign |
 | :cloud: [multi-stack-devops-infra-automation](https://github.com/penchalj/multi-stack-devops-infra-automation) | Multi-tier AWS infrastructure provisioned with Terraform and configured with Ansible | Terraform, Ansible, Docker, AWS |
 | :whale: [kubernetes-voting-app-cicd](https://github.com/penchalj/kubernetes-voting-app-cicd) | GitOps deployment of polyglot microservices on Amazon EKS | GitHub Actions, ArgoCD, Kustomize, EKS |
-
-## :chart_with_upwards_trend: GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=penchalj&show_icons=true&count_private=true&include_all_commits=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=penchalj" alt="GitHub Streak" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/40c463/penchalj" alt="Contribution history of penchalj" width="100%"/>
-</p>
